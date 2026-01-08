@@ -1,4 +1,4 @@
-# CausalFunnel Quiz
+# Quiz App
 
 A simple, responsive MCQ quiz application built with Next.js App Router. It fetches 15 questions from OpenTrivia, runs a 30-minute timer, and presents a collapsible report showing each question with the user’s answer and the correct answer. Data persists to Supabase when configured, with safe fallbacks to memory and localStorage.
 

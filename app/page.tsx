@@ -86,9 +86,6 @@ export default function StartPage() {
             >
               {loading ? "Starting..." : "Start Quiz"}
             </button>
-            <div className="text-sm text-gray-600">
-              <Link href="/leaderboard" className="hover:text-brand-700">View leaderboard</Link>
-            </div>
           </form>
         </div>
         <div className="hidden md:block">

@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, :root {
+  height: 100%;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900;
+  background-image:
+    radial-gradient(#00000008 1px, transparent 1px),
+    radial-gradient(#00000006 1px, transparent 1px);
+  background-position: 0 0, 10px 10px;
+  background-size: 20px 20px;
+}
+
+.footer-links {
+  flex-wrap: wrap;
+  word-break: break-word;
+}
+
+.btn-ripple {
+  position: relative;
+  overflow: hidden;
+}
+.btn-ripple::after {
+  content: "";
+  position: absolute;
+  left: var(--ripple-x, 50%);
+  top: var(--ripple-y, 50%);
+  width: 0;
+  height: 0;
+  transform: translate(-50%, -50%);
+  border-radius: 9999px;
+  background: rgba(255,255,255,0.4);
+  animation: ripple 500ms ease-out;
+}
+@keyframes ripple {
+  from { width: 0; height: 0; opacity: 0.6; }
+  to { width: 300px; height: 300px; opacity: 0; }
+}

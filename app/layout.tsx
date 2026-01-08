@@ -33,7 +33,7 @@ export default function RootLayout({
           <main className="flex-1">{children}</main>
           <footer className="border-t bg-white">
             <div className="mx-auto max-w-7xl w-full px-4 sm:px-6 py-4 text-xs sm:text-sm text-gray-600 flex flex-col items-center gap-2 sm:flex-row sm:items-center sm:justify-between">
-              <span className="text-center sm:text-left">© {new Date().getFullYear()} CausalFunnel</span>
+              <span className="text-center sm:text-left">© {new Date().getFullYear()} Quiz App</span>
               <span className="footer-links inline-flex items-center justify-center gap-x-3 gap-y-1 sm:gap-x-3 sm:justify-end">
                 <span>Developed by Tanmay Sawankar</span>
                 <a href="https://github.com/TanmaySawankar390" target="_blank" rel="noopener noreferrer" className="text-brand-700 hover:underline">GitHub</a>

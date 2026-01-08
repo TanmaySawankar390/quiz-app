@@ -140,13 +140,15 @@ export default function QuizPage() {
         <div className="lg:col-span-3 space-y-4">
           <div className="rounded-xl border bg-white p-6">
             <div className="flex flex-col min-h-[450px]">
-              <QuestionCard
-                index={current}
-                prompt={q.prompt}
-                choices={q.choices}
-                selected={selected}
-                onSelect={onSelect}
-              />
+              <div key={q.id} className="animate-fade-scale">
+                <QuestionCard
+                  index={current}
+                  prompt={q.prompt}
+                  choices={q.choices}
+                  selected={selected}
+                  onSelect={onSelect}
+                />
+              </div>
               <div className="mt-auto flex items-center justify-between pt-6">
               <div className="flex items-center gap-2">
                 <button onClick={prev} className="btn-ripple rounded-lg border text-sm sm:text-base sm:px-4 px-2 py-2 hover:bg-gray-50">

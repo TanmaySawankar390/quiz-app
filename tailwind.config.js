@@ -27,11 +27,16 @@ module.exports = {
         fadeIn: {
           "0%": { opacity: "0" },
           "100%": { opacity: "1" }
+        },
+        fadeScale: {
+          "0%": { opacity: "0", transform: "translateY(6px) scale(0.985)", filter: "blur(2px)" },
+          "100%": { opacity: "1", transform: "translateY(0) scale(1)", filter: "blur(0px)" }
         }
       },
       animation: {
         "fade-in-up": "fadeInUp 350ms ease-out",
-        "fade-in": "fadeIn 300ms ease-out"
+        "fade-in": "fadeIn 300ms ease-out",
+        "fade-scale": "fadeScale 250ms ease-out"
       }
     }
   },
